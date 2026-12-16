@@ -14,11 +14,3 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - run: ./test.ps1
         shell: pwsh
-        
-  linearb:
-    uses: workleap/wl-reusable-workflows/.github/workflows/linearb-deployment.yml@main
-    with:
-      environment: release
-    permissions:
-      id-token: write
-      contents: read
