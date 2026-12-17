@@ -9,5 +9,4 @@ jobs:
   create-release:
     permissions:
       contents: write
-      id-token: write
-    uses: workleap/wl-reusable-workflows/.github/workflows/create-stable-release.yml@main
+    uses: workleap/wl-reusable-workflows/.github/workflows/stable-release.yml@443bbb56288502219ac8c914d10cd1291af57d84 # 0.0.53
